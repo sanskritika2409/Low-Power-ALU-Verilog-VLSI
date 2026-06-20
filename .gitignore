@@ -1,0 +1,6 @@
+*.vcd
+*.log
+*.json
+*.jou
+*.cache
+*.runs
